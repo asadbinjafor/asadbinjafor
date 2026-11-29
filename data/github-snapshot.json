@@ -1,7 +1,7 @@
 {
   "username": "asadbinjafor",
   "updated": "2026-11-29",
-  "updated_at": "2026-11-29T02:07:00+06:00",
+  "updated_at": "2026-11-29T13:30:00+06:00",
   "public_repos": 30,
   "followers": 2,
   "stars": 8,
@@ -17,41 +17,6 @@
     "Jupyter Notebook": 1
   },
   "contributions": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0,
@@ -1871,6 +1836,11 @@
       "date": "2026-11-28",
       "level": 2,
       "count": 4
+    },
+    {
+      "date": "2026-11-29",
+      "level": 0,
+      "count": 0
     }
   ],
   "sources": [
