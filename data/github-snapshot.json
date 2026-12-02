@@ -1,8 +1,8 @@
 {
   "username": "asadbinjafor",
-  "updated": "2026-12-01",
-  "updated_at": "2026-12-01T08:10:00+06:00",
-  "public_repos": 30,
+  "updated": "2026-12-02",
+  "updated_at": "2026-12-02T08:37:00+06:00",
+  "public_repos": 34,
   "followers": 2,
   "stars": 8,
   "languages": {
@@ -10,7 +10,7 @@
     "C#": 1,
     "Python": 2,
     "HTML": 1,
-    "JavaScript": 1,
+    "JavaScript": 5,
     "C++": 2,
     "PHP": 10,
     "Java": 2,
@@ -1849,8 +1849,13 @@
     },
     {
       "date": "2026-12-01",
-      "level": 0,
-      "count": 0
+      "level": 2,
+      "count": 4
+    },
+    {
+      "date": "2026-12-02",
+      "level": 1,
+      "count": 1
     }
   ],
   "sources": [
