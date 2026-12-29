@@ -18,13 +18,13 @@
 </p>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg?v=3d9911da403c" />
-  <img src="./assets/stats.svg?v=73369e3c41ca" width="100%" alt="GitHub activity snapshot dated December 29, 2026: contributions, public repositories, longest contribution streak, and repository counts by primary language." />
+  <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg?v=57e0ffe1e2f9" />
+  <img src="./assets/stats.svg?v=650d89f62a27" width="100%" alt="GitHub activity snapshot dated December 29, 2026: contributions, public repositories, longest contribution streak, and repository counts by primary language." />
 </picture>
 
-<img src="./assets/activity.svg?v=977e5bbaba94" width="100%" alt="My GitHub contribution history from December 28, 2025 to December 28, 2026, with a decorative animated snake moving across the real activity grid." />
+<img src="./assets/activity.svg?v=f8fc3f7ea0a0" width="100%" alt="My GitHub contribution history from December 28, 2025 to December 29, 2026, with a decorative animated snake moving across the real activity grid." />
 
-<sub>Auto-updated every 6 hours · Last refreshed: **29 December 2026, 04:30 BST (UTC+6)** · Language mix counts repositories by their primary language.</sub>
+<sub>Auto-updated every 6 hours · Last refreshed: **29 December 2026, 13:12 BST (UTC+6)** · Language mix counts repositories by their primary language.</sub>
 
 ## `01` &nbsp; About me
 
